@@ -42,4 +42,7 @@ public class Cache<T> {
         }
         return items.get(i);
     }
+    public String getState() {
+        return items.toString();
+    }
 }
