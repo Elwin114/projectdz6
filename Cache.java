@@ -12,5 +12,11 @@ public class Cache<T> {
         this.n=n;
         this.items=new LinkedList<>();
     }
-    
+    public void add(T item){
+        items.add(item);
+        if ( items.size()> n){
+            items.removeFirst();
+        }
+    }
+
 }
