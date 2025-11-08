@@ -23,12 +23,5 @@ public class Test {
         System.out.println(cache.getItemByIndex(4));
         cache.add("Seventh");
         System.out.println(cache.getItemByIndex(4));//Тесты по получению элемента по индексу
-
-
-
-
-    
-
-
     }
 }
